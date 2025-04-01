@@ -1,0 +1,35 @@
+# macOS system files
+.DS_Store
+
+# Deno-specific files
+deno.lock
+deno_dir/
+
+# Slack SDK & auth-related files
+.env
+.env.local
+.env.*.local
+secrets.json
+
+# Editor & IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs & temporary files
+*.log
+*.tmp
+node_modules/
+
+# Build artifacts
+dist/
+out/
+
+# Debugging files
+*.trace
+*.prof
+
+# Slack-specific
+.slack/
+.devcontainer/
